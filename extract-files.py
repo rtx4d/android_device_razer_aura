@@ -59,22 +59,6 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/bin/hw/vendor.qti.hardware.qteeconnector@1.0-service',
         'vendor/bin/hw/vendor.qti.hardware.sensorscalibrate@1.0-service',
         'vendor/bin/hw/vendor.qti.hardware.tui_comm@1.0-service-qti',
-        'vendor/lib/com.qualcomm.qti.ant@1.0.so',
-        'vendor/lib/libGPQTEEC_vendor.so',
-        'vendor/lib/libQTEEConnector_vendor.so',
-        'vendor/lib/libqti-iopd.so',
-        'vendor/lib/libqti-iopd-client.so',
-        'vendor/lib/libsecureui_svcsock.so',
-        'vendor/lib/vendor.qti.esepowermanager@1.0.so',
-        'vendor/lib/vendor.qti.hardware.iop@1.0.so',
-        'vendor/lib/vendor.qti.hardware.iop@2.0.so',
-        'vendor/lib/vendor.qti.hardware.qteeconnector@1.0.so',
-        'vendor/lib/vendor.qti.hardware.scve.objecttracker@1.0.so',
-        'vendor/lib/vendor.qti.hardware.scve.panorama@1.0.so',
-        'vendor/lib/vendor.qti.hardware.sensorscalibrate@1.0.so',
-        'vendor/lib/vendor.qti.hardware.tui_comm@1.0.so',
-        'vendor/lib/hw/vendor.qti.esepowermanager@1.0-impl.so',
-        'vendor/lib/hw/vendor.qti.hardware.qteeconnector@1.0-impl.so',
         'vendor/lib64/com.qualcomm.qti.ant@1.0.so',
         'vendor/lib64/libGPQTEEC_vendor.so',
         'vendor/lib64/libQTEEConnector_vendor.so',
@@ -108,12 +92,7 @@ blob_fixups: blob_fixups_user_type = {
         .remove_needed('libhwbinder.so'),
     ('vendor/lib/libgps.utils.so', 'vendor/lib64/libgps.utils.so'): blob_fixup()
         .replace_needed('libcutils.so', 'libprocessgroup.so'),
-    'vendor/lib/libmmcamera_faceproc.so': blob_fixup()
-        .patchelf_version('0_18')
-        .clear_symbol_version('__aeabi_memcpy')
-        .clear_symbol_version('__aeabi_memset')
-        .clear_symbol_version('__gnu_Unwind_Find_exidx'),
-    ('vendor/lib64/libwvhidl.so', 'vendor/lib/mediadrm/libwvdrmengine.so', 'vendor/lib64/mediadrm/libwvdrmengine.so'): blob_fixup()
+    ('vendor/lib64/libwvhidl.so', 'vendor/lib64/mediadrm/libwvdrmengine.so'): blob_fixup()
         .add_needed('libcrypto_shim.so'),
 }  # fmt: skip
 
