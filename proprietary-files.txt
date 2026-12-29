@@ -229,6 +229,21 @@ vendor/lib64/vendor.qti.hardware.mwqemadapter@1.0.so|c041dbfc99643e791e52c4e7f3a
 vendor/lib64/vendor.qti.latency@2.0.so|82196d2863e012ad2b6e1b9af9d9ce7c611f64be
 vendor/lib64/vendor.qti.latency@2.1.so|d279c5e456bb3e546130df3cd6f398cea6b48eaf
 
+# Codec DSP firmware - from pucci - S2003
+vendor/firmware_mnt/image/cpe_9340.b01:vendor/firmware/cpe_9340.b01|0b93d26d34aef23d71c13aa6c2c9d8a4c554a5f0
+vendor/firmware_mnt/image/cpe_9340.b03:vendor/firmware/cpe_9340.b03|8f966460a1d26dd3203f48df6fd2b76852443857
+vendor/firmware_mnt/image/cpe_9340.b05:vendor/firmware/cpe_9340.b05|284766504fdbdaa691401b7301182bd7685918c7
+vendor/firmware_mnt/image/cpe_9340.b06:vendor/firmware/cpe_9340.b06|ea0d19b5ec94038ff50ce9eeb5e680a9b74a1fca
+vendor/firmware_mnt/image/cpe_9340.b07:vendor/firmware/cpe_9340.b07|eea934f250f4df6b18db693ad345800006603acf
+vendor/firmware_mnt/image/cpe_9340.b09:vendor/firmware/cpe_9340.b09|7efa6ac0aa27351f18cb61b375bbfc921afa9421
+vendor/firmware_mnt/image/cpe_9340.b11:vendor/firmware/cpe_9340.b11|c1f6c64bdc486fb37e6f9068f0c05409b9414574
+vendor/firmware_mnt/image/cpe_9340.b13:vendor/firmware/cpe_9340.b13|c63c98a0dd005d48f5f01ba1dbce7f68f068bf79
+vendor/firmware_mnt/image/cpe_9340.b15:vendor/firmware/cpe_9340.b15|11dafa7e07efa2311862deae7df2f7c92ecaf95d
+vendor/firmware_mnt/image/cpe_9340.b16:vendor/firmware/cpe_9340.b16|ae6d3784ab54ac4d5f02084d71f0e67e97e31207
+vendor/firmware_mnt/image/cpe_9340.b18:vendor/firmware/cpe_9340.b18|ac765e4910a7fc193a70b39609cda5e759f4db1f
+vendor/firmware_mnt/image/cpe_9340.b20:vendor/firmware/cpe_9340.b20|b4c2ef3bceb238e53d602a37054a3caf385fb773
+vendor/firmware_mnt/image/cpe_9340.mdt:vendor/firmware/cpe_9340.mdt|2b0a7c0dcf7df0f64985c13a79df8e9b0a82ebdd
+
 # Configstore - from SHIFT6MQ.SOS.5.0.G.20240820-RELEASE-OTA
 vendor/bin/hw/vendor.qti.hardware.capabilityconfigstore@1.0-service|53762150ee4adb0bbad7102c2e2c5aec14f266a6
 vendor/etc/init/vendor.qti.hardware.capabilityconfigstore@1.0-service.rc|4ede0250585a44b01d351bbc301d7a13cc3d783d
